@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "slug": "example-toy",
+      "title": "Example Toy",
+      "summary": "Short description of a small thing you made. Renders as a card on /cat/toys.",
+      "href": "https://example.com",
+      "status": "wip"
+    }
+  ]
+}

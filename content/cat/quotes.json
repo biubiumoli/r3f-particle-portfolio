@@ -1,0 +1,18 @@
+[
+  {
+    "text": "Replace this with a quote you like — anything that sets the tone of your hub.",
+    "author": "Author Name",
+    "work": "Source"
+  },
+  {
+    "text": "QuoteHero picks one at random on each visit. Add as many as you want.",
+    "author": "Author Name",
+    "work": "Source"
+  },
+  {
+    "text": "Each entry can optionally include a translator field for translated works.",
+    "author": "Original Author",
+    "work": "Original Work",
+    "translator": "Translator Name"
+  }
+]

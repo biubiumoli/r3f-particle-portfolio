@@ -1,0 +1,17 @@
+{
+  "greeting": "welcome",
+  "subgreeting": "have a seat",
+  "leaveMessage": "leave a note",
+  "loading": "loading…",
+  "notFound": "this path isn't on the map",
+  "essaysLink": "essays",
+  "toysLink": "toys",
+  "photosLink": "photos",
+  "contactLabel": "get in touch",
+  "switchAnimal": "switch",
+  "leaveMessageHeading": "want to say something?",
+  "leaveMessagePlaceholder": "drop a note — anything you want",
+  "leaveMessageSubmit": "send",
+  "leaveMessageSuccess": "got it, thanks",
+  "leaveMessageError": "couldn't send, try again later"
+}

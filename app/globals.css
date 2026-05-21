@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LXGW WenKai for deer hub */
+@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css');
+
+:root {
+  --foreground-rgb: 240, 230, 210;
+  --background-start-rgb: 10, 10, 10;
+  --background-end-rgb: 10, 10, 10;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+}
+
+/* WCAG focus visibility */
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Hub decoration ambient animations */
+
+/* Teacup steam — three wisps with different paths, sizes, and timing.
+   Each wisp slightly drifts horizontally as it rises (organic wandering). */
+@keyframes steam-wisp-a {
+  0%   { transform: translate(0, 0) scale(0.75); opacity: 0; }
+  18%  { opacity: 0.5; }
+  40%  { transform: translate(-4px, -12px) scale(0.9); }
+  70%  { transform: translate(2px, -24px) scale(1.05); opacity: 0.35; }
+  100% { transform: translate(-2px, -38px) scale(1.2); opacity: 0; }
+}
+@keyframes steam-wisp-b {
+  0%   { transform: translate(0, 0) scale(0.65); opacity: 0; }
+  22%  { opacity: 0.45; }
+  45%  { transform: translate(5px, -13px) scale(0.85); }
+  72%  { transform: translate(-3px, -25px) scale(1.0); opacity: 0.3; }
+  100% { transform: translate(3px, -40px) scale(1.15); opacity: 0; }
+}
+@keyframes steam-wisp-c {
+  0%   { transform: translate(0, 0) scale(0.7); opacity: 0; }
+  20%  { opacity: 0.5; }
+  50%  { transform: translate(0, -16px) scale(0.95); }
+  100% { transform: translate(4px, -42px) scale(1.1); opacity: 0; }
+}
+
+/* Book page flip — a small page-shaped overlay that rises and falls. */
+@keyframes book-page-flip {
+  /* Idle for most of the cycle, then a brief flip up and back. */
+  0%, 65%, 100% {
+    transform: perspective(160px) rotateX(0deg);
+    opacity: 0;
+  }
+  68%  { opacity: 0.55; }
+  78%  { transform: perspective(160px) rotateX(-95deg); }
+  85%  { transform: perspective(160px) rotateX(-70deg); }
+  92%  { transform: perspective(160px) rotateX(-20deg); opacity: 0.5; }
+  98%  { transform: perspective(160px) rotateX(0deg); opacity: 0; }
+}
+
+/* Yarn ball rolls left, then back. */
+@keyframes yarn-ball-roll {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  50%      { transform: translateX(-160px) rotate(-1080deg); }
+}
+/* Yarn line stretches in lockstep with the ball position. */
+@keyframes yarn-line-stretch {
+  0%, 100% { width: 0; opacity: 0; }
+  15%      { opacity: 0.4; }
+  50%      { width: 160px; opacity: 0.45; }
+  85%      { opacity: 0.4; }
+}
+
+.deco-steam-a    { animation: steam-wisp-a 4.5s ease-out infinite; }
+.deco-steam-b    { animation: steam-wisp-b 5.2s ease-out infinite 0.9s; }
+.deco-steam-c    { animation: steam-wisp-c 4.8s ease-out infinite 2.0s; }
+.deco-page-flip  { animation: book-page-flip 11s ease-in-out infinite; }
+.deco-yarn-ball  { animation: yarn-ball-roll 13s ease-in-out infinite; }
+.deco-yarn-line  { animation: yarn-line-stretch 13s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .deco-steam-a, .deco-steam-b, .deco-steam-c,
+  .deco-page-flip,
+  .deco-yarn-ball, .deco-yarn-line {
+    animation: none;
+  }
+  .deco-yarn-line { opacity: 0.3; width: 80px; }
+}
