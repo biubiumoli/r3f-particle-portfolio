@@ -8,10 +8,11 @@ export const catBio = {
     'First bio paragraph — replace me.',
     'Second bio paragraph — replace me.',
   ],
-  links: [
-    { label: 'email', href: 'mailto:you@example.com' },
-    { label: 'github', href: 'https://github.com/your-handle' },
-  ],
+  // Add your contact links here, e.g.:
+  //   { label: 'email',  href: 'mailto:you@example.com' },
+  //   { label: 'github', href: 'https://github.com/your-handle' },
+  // Empty array → NoteTag renders the bio card without a links footer.
+  links: [] as { label: string; href: string }[],
 }
 
 export type Bio = typeof catBio
