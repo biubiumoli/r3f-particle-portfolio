@@ -62,7 +62,7 @@ breathes apart rather than moving in lockstep.
 ## Quick start
 
 ```sh
-git clone https://github.com/llr-selfgit/r3f-particle-portfolio.git
+git clone https://github.com/biubiumoli/r3f-particle-portfolio.git
 cd r3f-particle-portfolio
 bun install        # or npm / pnpm / yarn
 bun run dev        # http://localhost:3000
